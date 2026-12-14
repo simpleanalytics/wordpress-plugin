@@ -1,14 +1,14 @@
 <?php
 /*
  * Plugin Name: Simple Analytics Official
- * Version: 1.116
+ * Version: 1.117
  * Plugin URI: https://docs.simpleanalytics.com/install-simple-analytics-on-wordpress
  * Description: Embed Simple Analytics script in your WordPress website
  * Author: Simple Analytics
  * Author URI: https://simpleanalytics.com/
- * Requires at least: 7.0.8
+ * Requires at least: 7.1.4
  * Requires PHP: 7.4.0
- * Tested up to: 7.1.5
+ * Tested up to: 7.2
  *
  * Text Domain: simple-analytics
  * Domain Path: /lang/
